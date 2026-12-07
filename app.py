@@ -68,7 +68,7 @@ if menu == "1. Home":
         Fondasi Fungsi, Limit, Kalkulus Diferensial, Kalkulus Integral, Deret Tak Hingga, hingga Persamaan Diferensial dan Optimasi AI.
         """)
     with col2:
-        st.success("**Identitas Proyek:**\n\n- **Mata Kuliah:** Kalkulus / Komputasi Matematika\n- **Institusi:** S1 Pendidikan Matematika UKSW\n- **Cakupan:** 30 Bab Terintegrasi")
+        st.success("**Identitas Proyek:**\n\n- **Mata Kuliah:** Pemograman Komputer\n- **Institusi:** S1 Pendidikan Matematika UKSW\n- **Cakupan:** 30 Bab Terintegrasi")
         st.metric(label="Total Topik Terintegrasi", value="30 Bab", delta="6 Bagian Utama")
 
 # ==========================================
@@ -608,8 +608,8 @@ elif menu == "15. About Developer":
     st.title("👨‍🎓 About Developer")
     st.markdown("""
     ### Profil Pengembang Media Pembelajaran
-    - **Nama Mahasiswa:** [Shalom Kareena Revi]
-    - **NIM:** [202024005]
+    - **Nama Mahasiswa:** Shalom Kareena Revi
+    - **NIM:** 202024005
     - **Program Studi:** S1 Pendidikan Matematika
     - **Fakultas:** Fakultas Keguruan dan Ilmu Pendidikan (FKIP)
     - **Institusi:** Universitas Kristen Satya Wacana (UKSW), Salatiga
